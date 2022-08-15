@@ -1,3 +1,7 @@
+import numpy as np
+import numpy.fft as f
+import time
+
 T=[0]
 t=0
 L=140
